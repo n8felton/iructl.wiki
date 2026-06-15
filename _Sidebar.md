@@ -18,4 +18,5 @@
 - [[Custom Scripts]]
 - [[Custom Apps]]
 - [[Manually Creating Resources]]
+- [[Configuration]]
 - [[GitHub Actions]]
