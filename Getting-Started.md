@@ -13,7 +13,7 @@ Follow the steps below to quickly get up and running with a local copy of your I
 5. Download your custom scripts from Iru: `iructl script pull --all`
 6. Download your custom apps from Iru: `iructl app pull --all`
 
-> [!Note]
+> [!NOTE]
 > Replace `<YOUR_API_URL_HERE>` and `<YOUR_API_TOKEN_HERE>` with your API URL and token. See the authentication section
 > [below](#authenticate-with-your-iru-tenant) for more details.
 
@@ -79,8 +79,9 @@ credentials for every command. The following environment variables are automatic
 the user.
 
 - `IRUCTL_TENANT`: The `https` API URL of your Iru tenant (e.g., https://mysubdomain.api.iru.com).
-- `IRUCTL_TOKEN`: The API token with permissions to your Iru tenant (see documentation:
-  [Generate an API Token](https://docs.iru.com/en/endpoint/api/iru-api-overview#generate-an-api-token)).
+- `IRUCTL_TOKEN`: The API token with permissions to your Iru tenant. See [[Token Permissions]] for the exact
+  permissions `iructl` requires, and [Generate an API Token](https://docs.iru.com/en/endpoint/api/iru-api-overview#generate-an-api-token)
+  for how to create one.
 
 >[!TIP]
 > These values can be added to your shell's startup file to be exported automatically.

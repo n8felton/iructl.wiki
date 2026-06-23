@@ -58,7 +58,7 @@ Your Iru tenant's API URL. When unset, commands that talk to the tenant prompt f
 interactively.
 
 ```yaml
-tenant_url: https://subdomain.api.iru.io
+tenant_url: https://subdomain.api.iru.com
 ```
 
 ### `payload_dir`
@@ -87,7 +87,8 @@ preview: true
 
 > [!IMPORTANT]
 > The Iru API token cannot be set in a config file — provide it with the `--api-token` / `-t` 
-> flag or by setting the `IRUCTL_TOKEN` environment variable.
+> flag or by setting the `IRUCTL_TOKEN` environment variable. See [[Token Permissions]] for the
+> permissions the token requires.
 
 ## Default config file locations
 
@@ -140,7 +141,7 @@ you want to pin and leave the rest unset:
 output_format: table
 info_format: plist
 git_enabled: true
-tenant_url: https://subdomain.api.iru.io
+tenant_url: https://subdomain.api.iru.com
 payload_dir: payloads
 debug: false
 preview: false

@@ -3,6 +3,8 @@
 **Getting Started**
 - [[Installation]]
 - [[Getting Started]]
+- [[Configuration]]
+- [[Token Permissions]]
 
 **Working with Resources**
 - [[Populating Your Local Repository]]
@@ -18,5 +20,12 @@
 - [[Custom Scripts]]
 - [[Custom Apps]]
 - [[Manually Creating Resources]]
-- [[Configuration]]
 - [[GitHub Actions]]
+
+**Python API Client**
+- [[API Client]]
+- [[Custom Profiles|API Custom Profiles]]
+- [[Custom Scripts|API Custom Scripts]]
+- [[Custom Apps|API Custom Apps]]
+- [[Blueprints|API Blueprints]]
+- [[Self Service Categories|API Self Service Categories]]

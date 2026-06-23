@@ -44,8 +44,8 @@ your GitHub repository.
 
 | Name              | Required | Description                                                    |
 | ----------------- | -------- | -------------------------------------------------------------- |
-| iructl_tenant        | true     | Your Iru tenant's API URL (https://subdomain.api.iru.io) |
-| iructl_token         | true     | Your Iru tenant API token                                   |
+| iructl_tenant        | true     | Your Iru tenant's API URL (https://subdomain.api.iru.com) |
+| iructl_token         | true     | Your Iru tenant API token (see [[Token Permissions]])       |
 | slack_webhook_url | false    | A Slack webhook URL for sending notifications                  |
 
 ### Example
@@ -98,8 +98,8 @@ GitHub are reflected in your Iru tenant.
 
 | Name              | Required | Description                                                    |
 | ----------------- | -------- | -------------------------------------------------------------- |
-| iructl_tenant        | true     | Your Iru tenant's API URL (https://subdomain.api.iru.io) |
-| iructl_token         | true     | Your Iru tenant API token                                   |
+| iructl_tenant        | true     | Your Iru tenant's API URL (https://subdomain.api.iru.com) |
+| iructl_token         | true     | Your Iru tenant API token (see [[Token Permissions]])       |
 | slack_webhook_url | false    | A Slack webhook URL for sending notifications                  |
 
 ### Example
