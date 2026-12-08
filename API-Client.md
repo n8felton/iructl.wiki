@@ -23,6 +23,9 @@ from iructl.api import (
     # Blueprints
     BlueprintsResource, BlueprintPayload, is_duplicate_assignment,
 
+    # Apple ADE
+    AppleAdeResource, AdeTokenPayload, AdeDevicePayload, UsersResource, UserPayload,
+
     # Self Service categories
     SelfServiceCategoriesResource, SelfServiceCategoryPayload,
 
@@ -107,6 +110,7 @@ The client ships one resource class per endpoint:
 - [[CustomAppsResource|API Custom Apps]]
 - [[BlueprintsResource|API Blueprints]]
 - [[SelfServiceCategoriesResource|API Self Service Categories]]
+- [[AppleAdeResource|API Apple ADE]]
 
 ## Opening a session
 

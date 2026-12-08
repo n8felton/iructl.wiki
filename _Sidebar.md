@@ -14,6 +14,7 @@
 - [[Listing and Showing Resources]]
 - [[Deleting Resources]]
 - [[Blueprint Assignment]]
+- [[ADE Integrations]]
 
 **Reference**
 - [[Custom Profiles]]
@@ -21,6 +22,7 @@
 - [[Custom Apps]]
 - [[Manually Creating Resources]]
 - [[GitHub Actions]]
+- [[ADE Token Expiry]]
 
 **Python API Client**
 - [[API Client]]
@@ -29,3 +31,4 @@
 - [[Custom Apps|API Custom Apps]]
 - [[Blueprints|API Blueprints]]
 - [[Self Service Categories|API Self Service Categories]]
+- [[Apple ADE|API Apple ADE]]

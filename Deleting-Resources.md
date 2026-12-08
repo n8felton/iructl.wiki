@@ -15,6 +15,10 @@ without making any changes.
 To limit the scope, pass `--local` to delete only the local copy (leaving the resource in Iru) or `--remote` to delete
 only the Iru copy (keeping your local files).
 
+> [!NOTE]
+> `iructl ade delete` works differently. It removes an Apple ADE integration from your tenant, has no `--force` option,
+> and asks you to type the integration's server name. See [[ADE Integrations]].
+
 ## Examples:
 ```
 iructl profile delete --id "de6cf090-cf14-4517-bc8e-110f2e4ed56a"
@@ -22,4 +26,8 @@ iructl profile delete --id "de6cf090-cf14-4517-bc8e-110f2e4ed56a"
 
 ```
 iructl app delete --path "apps/My App" --remote
+```
+
+```
+iructl ade delete --dry-run 4d3f19c7-420f-4f21-9421-0e6933071c8e
 ```

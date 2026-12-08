@@ -47,6 +47,7 @@ Usage: iructl [OPTIONS] COMMAND [ARGS]...
 │ profile   Interact with Iru Custom Profiles                                                                          │
 │ script    Interact with Iru Custom Scripts                                                                           │
 │ app       Interact with Iru Custom Apps                                                                              │
+│ ade       Interact with Apple Automated Device Enrollment integrations.                                              │
 │ new       Create a new repository                                                                                    │
 ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
 ```

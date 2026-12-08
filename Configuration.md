@@ -85,6 +85,16 @@ Enable experimental preview features.
 preview: true
 ```
 
+> [!NOTE]
+> `csv` is not a valid `output_format`. Only `iructl ade devices` writes CSV, so set it per command with
+> `--format csv`. `IRUCTL_OUTPUT_FORMAT=csv` makes every other command fail.
+
+### Settings that apply to `iructl ade`
+
+`iructl ade` needs no repository. These keys apply to it: `output_format`, `tenant_url`, and `debug`.
+`info_format`, `git_enabled`, `payload_dir`, and `preview` have no effect on it. The table columns of `iructl ade devices` come from
+`--columns` or the `IRUCTL_ADE_DEVICE_COLUMNS` environment variable. They have no config key. See [[ADE Integrations]].
+
 > [!IMPORTANT]
 > The Iru API token cannot be set in a config file — provide it with the `--api-token` / `-t` 
 > flag or by setting the `IRUCTL_TOKEN` environment variable. See [[Token Permissions]] for the
